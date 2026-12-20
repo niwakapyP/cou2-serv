@@ -1,0 +1,13 @@
+*.code-workspace
+*.key
+*.log
+*.pdf
+*.txt
+*.md
+*.pn
+*.png
+glaph_samp.py
+test2.py
+__pycache__/
+.vscode/
+output/

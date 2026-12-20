@@ -39,7 +39,7 @@ async def posts(request: datas, back: BackgroundTasks, req: Request):
     **002** : リクエストが不正のため終了
     """
     client_ip = req.state.client_ip
-    main.log.debug(f"@/data/ : POST_REQEST(from:{client_ip})")
+    main.log.debug(f"@/data/ : POST_REQEST(from:{client_ip},{request.tofrom.split(">")[0]})")
     main.req = request
     if main.run_task != True:
         main.log.warning("@/data/ : REQEST_QUITED(001)")
